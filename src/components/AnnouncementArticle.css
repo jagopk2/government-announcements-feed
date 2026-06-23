@@ -1,0 +1,81 @@
+.card-detail {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 20px;
+  color: #475569;
+}
+
+.card-detail h1 {
+  font-size: 2rem;
+  margin: 16px 0;
+}
+
+.dl-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+  margin-bottom: 20px;
+}
+
+.dl-grid dt {
+  color: #64748b;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.dl-grid dd {
+  color: #0f172a;
+  font-weight: 600;
+  margin: 0;
+}
+
+.paragraph-copy {
+  color: #334155;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  white-space: pre-line;
+}
+
+.btn-action {
+  padding: 8px 14px;
+  background: #2563eb;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+}
+
+.btn-action:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.btn-action.is-saved {
+  background: #059669;
+  border-color: #059669;
+  color: #ffffff;
+}
+
+.btn-action.is-saved:hover {
+  background: #047857;
+  border-color: #047857;
+}
+
+@media (max-width: 768px) {
+  .dl-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}

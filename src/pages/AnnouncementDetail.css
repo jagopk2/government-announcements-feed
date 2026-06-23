@@ -1,0 +1,19 @@
+.btn-back {
+  padding: 8px 14px;
+  background: #2563eb;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.btn-back:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
